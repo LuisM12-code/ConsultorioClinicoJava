@@ -9,7 +9,7 @@
 (En desarrollo - Aquí se explicará cómo iniciar sesión y usar los menús para agregar doctores, pacientes y citas).
 
 ## Créditos
-Desarrollado por: [Escribe tu Nombre Aquí]
+Desarrollado por: Luis Jaciel Montes
 
 ## Licencia
 MIT License
